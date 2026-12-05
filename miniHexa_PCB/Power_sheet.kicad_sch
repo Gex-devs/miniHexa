@@ -2886,8 +2886,8 @@
 	)
 	(text_box "Charging IC with Power Path managment \n"
 		(exclude_from_sim no)
-		(at 120.65 22.86 0)
-		(size 162.56 68.58)
+		(at 124.46 22.86 0)
+		(size 157.48 67.31)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2904,7 +2904,7 @@
 		)
 		(uuid "7a484aa5-6890-4f6f-abb6-fd6b164da58f")
 	)
-	(text_box "5VA Voltage Regulator \n"
+	(text_box "5V Voltage Regulator \n"
 		(exclude_from_sim no)
 		(at 20.32 92.71 0)
 		(size 134.62 91.44)
@@ -3071,6 +3071,12 @@
 		(uuid "98a57592-82e8-4f24-8018-1a8eadc15f73")
 	)
 	(junction
+		(at 264.16 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a371b582-9e62-41b1-aaf0-923b25db800c")
+	)
+	(junction
 		(at 162.56 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3087,12 +3093,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbcc397d-9d5b-4a64-84a1-dd77e03883e5")
-	)
-	(junction
-		(at 269.24 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be5d07bd-54e7-45c0-a09a-209172047f10")
 	)
 	(junction
 		(at 63.5 137.16)
@@ -3400,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 58.42) (xy 269.24 63.5)
+			(xy 264.16 58.42) (xy 264.16 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3647,6 +3647,16 @@
 			(type default)
 		)
 		(uuid "8a80aec9-aa81-4b1c-a1ed-96f46ea107b1")
+	)
+	(wire
+		(pts
+			(xy 264.16 58.42) (xy 269.24 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91fb0cd7-022d-4204-b6d5-ad3ebd1d07b1")
 	)
 	(wire
 		(pts
@@ -3900,7 +3910,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 58.42) (xy 269.24 58.42)
+			(xy 257.81 58.42) (xy 264.16 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5748,7 +5758,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 269.24 63.5 0)
+		(at 264.16 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5758,7 +5768,7 @@
 		(dnp no)
 		(uuid "37255754-afa6-49e4-b558-b6260e8ed506")
 		(property "Reference" "#PWR026"
-			(at 269.24 69.85 0)
+			(at 264.16 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5769,7 +5779,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 271.78 66.294 0)
+			(at 266.7 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5779,7 +5789,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 269.24 63.5 0)
+			(at 264.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5790,7 +5800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 63.5 0)
+			(at 264.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5801,7 +5811,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 269.24 63.5 0)
+			(at 264.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6069,7 +6079,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "57279af7-2acf-4d72-8ad4-e5b032346109")
 		(property "Reference" "#PWR039"
 			(at 193.04 92.71 0)
@@ -6083,7 +6092,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 91.44 0)
+			(at 196.596 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6716,10 +6725,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "746db420-196c-4a8f-aa4d-b32620b31565")
 		(property "Reference" "C25"
-			(at 191.77 48.26 90)
+			(at 195.58 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6729,7 +6737,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 191.77 50.8 90)
+			(at 195.58 60.198 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
